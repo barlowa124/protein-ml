@@ -1,6 +1,7 @@
 # Single source of truth: backbone, generator, scorer, and report settings.
 
 backbone:
+  id: "1l2y"
   pdb: "tests/fixtures/1L2Y.pdb"    # trp-cage miniprotein (20 aa) — fast demo
   chain: "A"
 
